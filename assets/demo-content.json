@@ -1,0 +1,286 @@
+{
+  "course": {
+    "code": "CS-101",
+    "title": "Computer Basics",
+    "brand": "Computer Basics",
+    "brandSub": "CS-101 Studio",
+    "edition": "CS-101 · Course reader",
+    "paperTitle": "CS-101 Computer Basics · Practice Paper",
+    "paperInst": "CS-101 · Computer Basics",
+    "posterFoot": "Hardware · Software · Files",
+    "key": "cs101.studio.v3",
+    "slug": "cs-101-computer-basics"
+  },
+  "units": [
+    {
+      "id": 1,
+      "ref": "Ch. 1",
+      "title": { "en": "Unit 1: Computer Hardware Basics", "ur": "یونٹ 1: کمپیوٹر ہارڈویئر کے بنیادی اصول" },
+      "mcqs": [
+        {
+          "id": "u1-mcq-1",
+          "q": { "en": "Which part of a computer carries out arithmetic and logic operations?", "ur": "کمپیوٹر کا کون سا حصہ حسابی اور منطقی کارروائیاں انجام دیتا ہے؟" },
+          "options": {
+            "a": { "en": "Monitor", "ur": "مونٹر" },
+            "b": { "en": "CPU", "ur": "سی پی یو" },
+            "c": { "en": "Keyboard", "ur": "کی بورڈ" },
+            "d": { "en": "Printer", "ur": "پرنٹر" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "The central processing unit (CPU) fetches, decodes and executes instructions, and performs arithmetic and logic operations.",
+            "ur": "سنٹرل پروسیسنگ یونٹ (CPU) ہدایات حاصل کرتا، انہیں سمجھتا اور چلاتا ہے، اور حسابی و منطقی کارروائیاں انجام دیتا ہے۔"
+          }
+        },
+        {
+          "id": "u1-mcq-2",
+          "q": { "en": "What is the main function of RAM?", "ur": "RAM کا بنیادی کام کیا ہے؟" },
+          "options": {
+            "a": { "en": "Store data permanently", "ur": "ڈیٹا ہمیشہ کے لیے محفوظ کرنا" },
+            "b": { "en": "Hold data and instructions while the computer is running", "ur": "کمپیوٹر چلتے وقت ڈیٹا اور ہدایات رکھنا" },
+            "c": { "en": "Print documents", "ur": "دستاویزات پرنٹ کرنا" },
+            "d": { "en": "Supply power to the motherboard", "ur": "مدر بورڈ کو بجلی پہنچانا" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "RAM is the working memory. It holds the programs and data currently in use and loses its contents when the power is turned off.",
+            "ur": "RAM ورکنگ میموری ہے۔ یہ چلنے والے پروگرام اور ڈیٹا رکھتی ہے اور بجلی بند ہونے پر اس کا مواد ختم ہو جاتا ہے۔"
+          }
+        },
+        {
+          "id": "u1-mcq-3",
+          "q": { "en": "Which of these is an input device?", "ur": "ان میں سے کون سا ان پٹ ڈیوائس ہے؟" },
+          "options": {
+            "a": { "en": "Speaker", "ur": "اسپیکر" },
+            "b": { "en": "Scanner", "ur": "اسکینر" },
+            "c": { "en": "Monitor", "ur": "مونٹر" },
+            "d": { "en": "Plotter", "ur": "پلاٹر" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "A scanner sends data into the computer, so it is an input device. Speakers, monitors and plotters send results out.",
+            "ur": "اسکینر کمپیوٹر میں ڈیٹا بھیجتا ہے، اس لیے یہ ان پٹ ڈیوائس ہے۔ اسپیکر، مونٹر اور پلاٹر نتائج باہر بھیجتے ہیں۔"
+          }
+        },
+        {
+          "id": "u1-mcq-4",
+          "q": { "en": "What does ROM stand for?", "ur": "ROM کا مطلب کیا ہے؟" },
+          "options": {
+            "a": { "en": "Read-Only Memory", "ur": "ریڈ اونلی میموری" },
+            "b": { "en": "Random-Output Memory", "ur": "رینڈم آؤٹ پٹ میموری" },
+            "c": { "en": "Run-Only Module", "ur": "رن اونلی ماڈیول" },
+            "d": { "en": "Read-Output Media", "ur": "ریڈ آؤٹ پٹ میڈیا" }
+          },
+          "answer": "a",
+          "explanation": {
+            "en": "ROM stands for Read-Only Memory. It keeps its contents without power and stores the startup instructions.",
+            "ur": "ROM کا مطلب Read-Only Memory ہے۔ یہ بجلی کے بغیر بھی اپنا مواد محفوظ رکھتی ہے اور اسٹارٹ اپ ہدایات رکھتی ہے۔"
+          }
+        },
+        {
+          "id": "u1-mcq-5",
+          "q": { "en": "Which quantity is measured in hertz (Hz)?", "ur": "ہرٹز (Hz) میں کون سی چیز ناپی جاتی ہے؟" },
+          "options": {
+            "a": { "en": "Storage capacity", "ur": "اسٹوریج کی گنجائش" },
+            "b": { "en": "Clock speed", "ur": "کلاک اسپیڈ" },
+            "c": { "en": "Screen size", "ur": "اسکرین کا سائز" },
+            "d": { "en": "Battery life", "ur": "بیٹری کی زندگی" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "Hertz measures cycles per second. A processor's clock speed is the number of cycles it completes each second.",
+            "ur": "ہرٹز سے فی سیکنڈ چکر ناپے جاتے ہیں۔ پروسیسر کی کلاک اسپیڈ ہر سیکنڈ مکمل ہونے والے چکروں کی تعداد ہے۔"
+          }
+        },
+        {
+          "id": "u1-mcq-6",
+          "q": { "en": "Which component carries data between the CPU, memory and expansion slots?", "ur": "CPU، میموری اور ایکسپینشن سلاٹس کے درمیان ڈیٹا کون سا حصہ منتقل کرتا ہے؟" },
+          "options": {
+            "a": { "en": "Power supply", "ur": "پاور سپلائی" },
+            "b": { "en": "System bus", "ur": "سسٹم بس" },
+            "c": { "en": "Cooling fan", "ur": "کولنگ فین" },
+            "d": { "en": "Drive bay", "ur": "ڈرائیو بے" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "The system bus is the set of pathways that carries addresses, data and control signals between the main parts of the computer.",
+            "ur": "سسٹم بس راستوں کا مجموعہ ہے جو کمپیوٹر کے بڑے حصوں کے درمیان پتے، ڈیٹا اور کنٹرول سگنل لے جاتی ہے۔"
+          }
+        }
+      ],
+      "sqs": [
+        {
+          "id": "u1-sq-1",
+          "q": { "en": "What is the difference between RAM and ROM?", "ur": "RAM اور ROM میں کیا فرق ہے؟" },
+          "answer": {
+            "en": "RAM is temporary working memory that is read and written while the computer runs, and it loses its contents when the power is off. ROM is permanent memory that stores startup instructions and keeps its contents without power.",
+            "ur": "RAM عارضی ورکنگ میموری ہے جسے کمپیوٹر چلتے وقت پڑھا اور لکھا جاتا ہے، اور بجلی بند ہونے پر اس کا مواد ختم ہو جاتا ہے۔ ROM مستقل میموری ہے جو اسٹارٹ اپ ہدایات رکھتی ہے اور بجلی کے بغیر بھی مواد محفوظ رکھتی ہے۔"
+          }
+        },
+        {
+          "id": "u1-sq-2",
+          "q": { "en": "What is a peripheral device? Give one example of an input and one of an output peripheral.", "ur": "پیری فیرل ڈیوائس کیا ہے؟ ان پٹ اور آؤٹ پٹ پیری فیرل کی ایک ایک مثال دیں۔" },
+          "answer": {
+            "en": "A peripheral is any device connected to the computer that provides input, output or extra storage. A keyboard is an input peripheral and a monitor is an output peripheral.",
+            "ur": "پیری فیرل ہر وہ ڈیوائس ہے جو کمپیوٹر سے منسلک ہو اور ان پٹ، آؤٹ پٹ یا اضافی اسٹوریج فراہم کرے۔ کی بورڈ ان پٹ پیری فیرل ہے اور مونٹر آؤٹ پٹ پیری فیرل ہے۔"
+          }
+        }
+      ],
+      "lqs": [
+        {
+          "id": "u1-lq-1",
+          "q": { "en": "Explain the roles of the CPU, main memory and secondary storage in a computer system.", "ur": "کمپیوٹر سسٹم میں CPU، مین میموری اور سیکنڈری اسٹوریج کے کردار بیان کریں۔" },
+          "keyPoints": {
+            "en": [
+              "CPU: fetches, decodes and executes instructions, and contains the control unit and the arithmetic logic unit.",
+              "Main memory (RAM): holds the programs and data currently in use so the CPU can reach them quickly.",
+              "Secondary storage: keeps programs and files permanently, for example on a hard disk or SSD.",
+              "Data flow: addresses, data and control signals move between these parts over the system bus."
+            ],
+            "ur": [
+              "CPU: ہدایات حاصل کرتا، سمجھتا اور چلاتا ہے، اور اس میں کنٹرول یونٹ اور حسابی منطقی یونٹ ہوتے ہیں۔",
+              "مین میموری (RAM): چلنے والے پروگرام اور ڈیٹا رکھتی ہے تاکہ CPU انہیں جلد حاصل کر سکے۔",
+              "سیکنڈری اسٹوریج: پروگرام اور فائلیں مستقل طور پر محفوظ رکھتی ہے، مثلاً ہارڈ ڈسک یا SSD پر۔",
+              "ڈیٹا کا بہاؤ: پتے، ڈیٹا اور کنٹرول سگنل ان حصوں کے درمیان سسٹم بس کے ذریعے منتقل ہوتے ہیں۔"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "ref": "Ch. 2",
+      "title": { "en": "Unit 2: Operating Systems and Files", "ur": "یونٹ 2: آپریٹنگ سسٹمز اور فائلیں" },
+      "mcqs": [
+        {
+          "id": "u2-mcq-1",
+          "q": { "en": "What is the main job of an operating system?", "ur": "آپریٹنگ سسٹم کا بنیادی کام کیا ہے؟" },
+          "options": {
+            "a": { "en": "Design documents", "ur": "دستاویزات ڈیزائن کرنا" },
+            "b": { "en": "Manage hardware, files and running programs", "ur": "ہارڈویئر، فائلوں اور چلنے والے پروگراموں کا انتظام کرنا" },
+            "c": { "en": "Print photographs", "ur": "تصاویر پرنٹ کرنا" },
+            "d": { "en": "Repair hardware faults", "ur": "ہارڈویئر کی خرابیاں ٹھیک کرنا" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "An operating system controls the hardware, organises files and folders, and decides which program uses the processor and memory.",
+            "ur": "آپریٹنگ سسٹم ہارڈویئر کو کنٹرول کرتا ہے، فائلوں اور فولڈرز کو ترتیب دیتا ہے، اور طے کرتا ہے کہ کون سا پروگرام پروسیسر اور میموری استعمال کرے گا۔"
+          }
+        },
+        {
+          "id": "u2-mcq-2",
+          "q": { "en": "Which of these is an example of system software?", "ur": "ان میں سے کون سا سسٹم سافٹ ویئر کی مثال ہے؟" },
+          "options": {
+            "a": { "en": "Word processor", "ur": "ورڈ پروسیسر" },
+            "b": { "en": "Operating system", "ur": "آپریٹنگ سسٹم" },
+            "c": { "en": "Web browser", "ur": "ویب براؤزر" },
+            "d": { "en": "Image editor", "ur": "امیج ایڈیٹر" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "System software runs the computer itself. An operating system is system software; word processors, browsers and editors are application software.",
+            "ur": "سسٹم سافٹ ویئر خود کمپیوٹر کو چلاتا ہے۔ آپریٹنگ سسٹم سسٹم سافٹ ویئر ہے؛ ورڈ پروسیسر، براؤزر اور ایڈیٹر ایپلیکیشن سافٹ ویئر ہیں۔"
+          }
+        },
+        {
+          "id": "u2-mcq-3",
+          "q": { "en": "What is a file extension used for?", "ur": "فائل ایکسٹینشن کس لیے استعمال ہوتی ہے؟" },
+          "options": {
+            "a": { "en": "To show the file's size", "ur": "فائل کا سائز دکھانے کے لیے" },
+            "b": { "en": "To show the file's type and the program that opens it", "ur": "فائل کی قسم اور اسے کھولنے والا پروگرام دکھانے کے لیے" },
+            "c": { "en": "To show who created the file", "ur": "یہ دکھانے کے لیے کہ فائل کس نے بنائی" },
+            "d": { "en": "To hide the file", "ur": "فائل چھپانے کے لیے" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "The extension is the short suffix after the dot, such as .txt or .png. It tells the operating system the file type and which program should open it.",
+            "ur": "ایکسٹینشن نقطے کے بعد لکھا مختصر لاحقہ ہے، جیسے txt. یا png.۔ یہ آپریٹنگ سسٹم کو فائل کی قسم اور اسے کھولنے والا پروگرام بتاتی ہے۔"
+          }
+        },
+        {
+          "id": "u2-mcq-4",
+          "q": { "en": "What happens when a file is saved from RAM to a disk?", "ur": "جب فائل RAM سے ڈسک پر محفوظ کی جاتی ہے تو کیا ہوتا ہے؟" },
+          "options": {
+            "a": { "en": "It is deleted from RAM automatically", "ur": "یہ RAM سے خودبخود مٹ جاتی ہے" },
+            "b": { "en": "It is written to permanent storage so it can be opened later", "ur": "یہ مستقل اسٹوریج میں لکھ دی جاتی ہے تاکہ بعد میں کھل سکے" },
+            "c": { "en": "It becomes a shortcut", "ur": "یہ شارٹ کٹ بن جاتی ہے" },
+            "d": { "en": "It moves to the clipboard", "ur": "یہ کلپ بورڈ میں چلی جاتی ہے" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "Saving writes a copy of the working data from RAM to secondary storage, where it stays after the computer is switched off.",
+            "ur": "سیو کرنے سے RAM میں موجود ڈیٹا کی نقل سیکنڈری اسٹوریج پر لکھ دی جاتی ہے، جہاں کمپیوٹر بند ہونے کے بعد بھی محفوظ رہتی ہے۔"
+          }
+        },
+        {
+          "id": "u2-mcq-5",
+          "q": { "en": "Which keyboard shortcut usually copies the selected item?", "ur": "منتخب چیز کو کاپی کرنے کے لیے عام طور پر کون سا شارٹ کٹ استعمال ہوتا ہے؟" },
+          "options": {
+            "a": { "en": "Ctrl + X", "ur": "Ctrl + X" },
+            "b": { "en": "Ctrl + C", "ur": "Ctrl + C" },
+            "c": { "en": "Ctrl + V", "ur": "Ctrl + V" },
+            "d": { "en": "Ctrl + Z", "ur": "Ctrl + Z" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "Ctrl + C copies the selection, Ctrl + X cuts it and Ctrl + V pastes it.",
+            "ur": "Ctrl + C منتخب چیز کاپی کرتا ہے، Ctrl + X اسے کاٹتا ہے اور Ctrl + V اسے پیسٹ کرتا ہے۔"
+          }
+        },
+        {
+          "id": "u2-mcq-6",
+          "q": { "en": "What is a folder used for?", "ur": "فولڈر کس لیے استعمال ہوتا ہے؟" },
+          "options": {
+            "a": { "en": "Increasing the size of a disk", "ur": "ڈسک کا سائز بڑھانے کے لیے" },
+            "b": { "en": "Grouping files so they are easier to find", "ur": "فائلوں کو گروپ کرنے کے لیے تاکہ انہیں ڈھونڈنا آسان ہو" },
+            "c": { "en": "Running antivirus scans", "ur": "اینٹی وائرس اسکین چلانے کے لیے" },
+            "d": { "en": "Compressing files", "ur": "فائلوں کو کمپریس کرنے کے لیے" }
+          },
+          "answer": "b",
+          "explanation": {
+            "en": "A folder is a container that groups related files and other folders, which keeps storage organised.",
+            "ur": "فولڈر ایک کنٹینر ہے جو متعلقہ فائلوں اور دوسرے فولڈرز کو گروپ کرتا ہے، جس سے اسٹوریج منظم رہتی ہے۔"
+          }
+        }
+      ],
+      "sqs": [
+        {
+          "id": "u2-sq-1",
+          "q": { "en": "What is the difference between copying and moving a file?", "ur": "فائل کاپی کرنے اور موو کرنے میں کیا فرق ہے؟" },
+          "answer": {
+            "en": "Copying makes a duplicate of the file and keeps the original in place. Moving transfers the file to a new location, so it no longer exists at the old location.",
+            "ur": "کاپی کرنے سے فائل کی نقل بن جاتی ہے اور اصل فائل اپنی جگہ رہتی ہے۔ موو کرنے سے فائل نئی جگہ منتقل ہو جاتی ہے، اس لیے پرانی جگہ پر باقی نہیں رہتی۔"
+          }
+        },
+        {
+          "id": "u2-sq-2",
+          "q": { "en": "Name two tasks performed by an operating system.", "ur": "آپریٹنگ سسٹم کے دو کام لکھیں۔" },
+          "answer": {
+            "en": "It manages memory by allocating space to running programs, and it organises files and folders on storage devices. It also controls connected devices and decides which program uses the processor.",
+            "ur": "یہ چلنے والے پروگراموں کو میموری مختص کر کے میموری کا انتظام کرتا ہے، اور اسٹوریج ڈیوائسز پر فائلوں اور فولڈرز کو ترتیب دیتا ہے۔ یہ منسلک ڈیوائسز کو بھی کنٹرول کرتا ہے اور طے کرتا ہے کہ پروسیسر کون سا پروگرام استعمال کرے گا۔"
+          }
+        }
+      ],
+      "lqs": [
+        {
+          "id": "u2-lq-1",
+          "q": { "en": "Describe how a file is saved to storage and later opened, using the ideas of RAM, secondary storage and the operating system.", "ur": "RAM، سیکنڈری اسٹوریج اور آپریٹنگ سسٹم کے تصورات استعمال کرتے ہوئے بتائیں کہ فائل اسٹوریج پر کیسے محفوظ ہوتی ہے اور بعد میں کیسے کھلتی ہے۔" },
+          "keyPoints": {
+            "en": [
+              "Saving: the application sends the file to the operating system, which writes it to secondary storage.",
+              "Location: the file is stored with a name and extension that identify its type.",
+              "Opening: the user selects the file and the operating system finds it, loads it into RAM and starts the linked application.",
+              "Roles: RAM holds the working copy, secondary storage keeps it permanently, and the operating system coordinates both."
+            ],
+            "ur": [
+              "سیو کرنا: ایپلیکیشن فائل آپریٹنگ سسٹم کو بھیجتی ہے جو اسے سیکنڈری اسٹوریج پر لکھ دیتا ہے۔",
+              "مقام: فائل ایک نام اور ایکسٹینشن کے ساتھ محفوظ ہوتی ہے جو اس کی قسم بتاتے ہیں۔",
+              "کھولنا: صارف فائل منتخب کرتا ہے، آپریٹنگ سسٹم اسے ڈھونڈ کر RAM میں لوڈ کرتا ہے اور متعلقہ ایپلیکیشن چلاتا ہے۔",
+              "کردار: RAM ورکنگ کاپی رکھتی ہے، سیکنڈری اسٹوریج اسے مستقل محفوظ رکھتی ہے، اور آپریٹنگ سسٹم دونوں کو مربوط کرتا ہے۔"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
